@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ xét nghiệm và phân tích nước – DigiWater</title>
+    <meta name="description" content="DigiWater cung cấp dịch vụ xét nghiệm nước sinh hoạt, nước uống, phân tích kim loại nặng và vi sinh chuyên sâu.">
+    <link rel="icon" type="image/png" href="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/digiwater-favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 scrolled">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            
+            <a href="index.html" class="flex items-center">
+                <img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/digiwater-logo-01.png"
+                    alt="DigiWater Logo"
+                    class="h-10 md:h-12 object-contain"
+                    referrerpolicy="no-referrer">
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex space-x-8 items-center">
+                <a href="index.html" class="nav-link">Trang chủ</a>
+                <a href="about.html" class="nav-link">Về DigiWater</a>
+                <a href="services.html" class="nav-link active">Dịch vụ xét nghiệm</a>
+                <a href="contact.html" class="nav-link">Liên hệ</a>
+                <a href="tel:18008130" class="btn btn-primary py-2 px-6 rounded-full text-sm font-semibold">
+                    1800 8130
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-toggle"
+                class="lg:hidden flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none">
+                <span class="block w-6 h-0.5 bg-slate-900 transition-transform duration-300"></span>
+                <span class="block w-6 h-0.5 bg-slate-900 transition-opacity duration-300"></span>
+                <span class="block w-6 h-0.5 bg-slate-900 transition-transform duration-300"></span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="fixed top-0 left-0 w-full h-screen bg-white z-[100] translate-x-full transition-transform duration-500 lg:hidden flex flex-col justify-center items-center space-y-8 text-xl font-medium">
+
+        <a href="index.html" class="mobile-nav-link">Trang chủ</a>
+        <a href="about.html" class="mobile-nav-link">Về DigiWater</a>
+        <a href="services.html" class="mobile-nav-link active">Dịch vụ xét nghiệm</a>
+        <a href="contact.html" class="mobile-nav-link">Liên hệ</a>
+
+        <a href="tel:18008130"
+        class="btn btn-primary py-3 px-10 rounded-full">
+            Hotline: 1800 8130
+        </a>
+
+        <button id="menu-close"
+            class="absolute top-6 right-6 text-3xl">
+            ×
+        </button>
+
+    </div>
+
+    <main>
+        <!-- Hero Services -->
+        <section class="relative pt-40 pb-20 bg-slate-900 overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+                <img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/trung-tam-nghien-cuu-giai-phap-xu-ly-nuoc-toi-uu-digiwater.jpg" alt="Testing Background" class="w-full h-full object-cover" referrerPolicy="no-referrer">
+            </div>
+            <div class="container mx-auto px-4 relative z-10 text-center reveal">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Dịch vụ xét nghiệm và phân tích nước</h1>
+                <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto text-center">
+                    Phân tích chính xác tình trạng nguồn nước đầu vào để tư vấn giải pháp xử lý phù hợp, an toàn và bền vững cho từng gia đình và công trình.
+                </p>
+            </div>
+        </section>
+
+        <!-- Overview -->
+        <section class="py-10 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto text-center reveal">
+                    <h2 class="text-3xl font-bold mb-8">Tại sao cần xét nghiệm nước?</h2>
+                    <p class="text-slate-600 text-lg leading-relaxed mb-10 text-justify">
+                        Xét nghiệm nước là bước quan trọng để xác định chính xác tình trạng nguồn nước trước khi áp dụng bất kỳ giải pháp xử lý nào. DigiWater cung cấp dịch vụ phân tích nước nhằm xác định các tạp chất ảnh hưởng đến sức khỏe, đánh giá chất lượng nước sinh hoạt và kiểm tra tính an toàn của nước uống.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-50 rounded-2xl text-left flex items-center">
+                            <svg class="w-6 h-6 text-sky-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-sm font-medium">Xác định tạp chất gây hại</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl text-left flex items-center">
+                            <svg class="w-6 h-6 text-sky-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-sm font-medium">Đánh giá độ an toàn nước uống</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl text-left flex items-center">
+                            <svg class="w-6 h-6 text-sky-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-sm font-medium">Bảo vệ thiết bị xử lý nước</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl text-left flex items-center">
+                            <svg class="w-6 h-6 text-sky-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-sm font-medium">Đưa ra giải pháp xử lý tối ưu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Infographic Section -->
+        <section class="py-10 bg-white relative overflow-hidden">
+            <!-- Background subtle elements -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-sky-50 rounded-full blur-3xl opacity-50 translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-50 rounded-full blur-3xl opacity-50 -translate-x-1/2 translate-y-1/2"></div>
+
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="text-center mb-10 reveal">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-slate-900">Quy trình xét nghiệm nước tại DigiWater</h2>
+                    <p class="text-slate-600 max-w-3xl mx-auto text-lg leading-relaxed">
+                        Quy trình khoa học, minh bạch và nhanh chóng giúp khách hàng thấu hiểu nguồn nước của mình chỉ trong vài bước đơn giản.
+                    </p>
+                </div>
+
+                <!-- Infographic Container -->
+                <div class="max-w-6xl mx-auto relative">
+                    
+                    <!-- Desktop Main Connector Line (Base) -->
+                    <div class="hidden lg:block absolute top-12 left-0 w-full h-0.5 bg-slate-100 -z-10">
+                        <div class="absolute top-0 left-0 h-full bg-gradient-to-r from-sky-400 via-blue-500 to-cyan-400 w-full opacity-20"></div>
+                    </div>
+
+                    <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12 lg:gap-4">
+                        
+                        <!-- Step 1 -->
+                        <div class="flex-1 w-full lg:w-auto flex flex-col items-center lg:items-start reveal">
+                            <div class="mb-8">
+                                <div data-step-icon class="relative w-24 h-24 rounded-3xl bg-white border-2 border-sky-100 shadow-sm flex items-center justify-center text-sky-600 group hover:border-sky-500 hover:shadow-lg hover:shadow-sky-100 transition-all duration-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.27-2.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold flex items-center justify-center">01</div>
+                                </div>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <h4 class="text-xl font-bold text-slate-900 mb-3">Đăng ký xét nghiệm</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed max-w-xs">
+                                    Khách hàng đăng ký dịch vụ xét nghiệm nước với DigiWater qua hotline.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Mobile Connector Line 1 -->
+                        <div class="lg:hidden w-0.5 h-12 bg-sky-200 -my-6"></div>
+                        <!-- Step 2 -->
+                        <div class="flex-1 w-full lg:w-auto flex flex-col items-center lg:items-start reveal delay-100">
+                            <div class="mb-8 flex justify-center lg:justify-start w-full">
+                                <div data-step-icon class="relative w-24 h-24 rounded-3xl bg-white border-2 border-sky-100 shadow-sm flex items-center justify-center text-sky-600 group hover:border-sky-500 hover:shadow-lg hover:shadow-sky-100 transition-all duration-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46L16 2.64V2c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v.64l-4.38.82C2.48 3.64 2 4.64 2 5.75V19c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5.75c0-1.11-.48-2.11-1.62-2.29zM10 2h4v.64l-4 .75V2zM4 5.75l16-3V19H4V5.75z"/><path d="M7 10h10v2H7zM7 14h10v2H7z"/></svg>
+                                    <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold flex items-center justify-center">02</div>
+                                </div>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <h4 class="text-xl font-bold text-slate-900 mb-3">Lấy mẫu nước</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed max-w-xs lg:hidden">
+                                    Linh hoạt theo từng khu vực địa lý của khách hàng.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2 Branching Cards (Desktop: Centered on line) -->
+                        <div class="flex-[2] w-full relative reveal delay-150 py-0 lg:py-8 active">
+                            <!-- Mobile Brackets (lg:hidden) -->
+                            <div class="lg:hidden absolute top-0 bottom-0 left-0 w-4 border-l-2 border-y-2 border-sky-200 rounded-l-xl pointer-events-none"></div>
+                            <div class="lg:hidden absolute top-0 bottom-0 right-0 w-4 border-r-2 border-y-2 border-sky-200 rounded-r-xl pointer-events-none"></div>
+                            <!-- Branching Lines (Desktop Only) -->
+                            <div class="hidden lg:block absolute inset-0 -z-10">
+                                <!-- Left Branch (Y-shape) -->
+                                <svg class="absolute top-0 left-0 w-12 h-full text-sky-200" fill="none" preserveAspectRatio="none" viewBox="0 0 48 240">
+                                    <path d="M0 112 H24 V50 H48 M24 50 V174 H48" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                                <!-- Right Branch (Y-shape inverted) -->
+                                <svg class="absolute top-0 right-0 w-12 h-full text-sky-200" fill="none" preserveAspectRatio="none" viewBox="0 0 48 240">
+                                    <path d="M48 112 H24 V50 H0 M24 50 V174 H0" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+
+                            <div class="flex flex-col gap-6 lg:px-12">
+                                <!-- Card A -->
+                                <div data-branch-card class="p-5 bg-white rounded-2xl border-2 border-sky-100 hover:border-sky-400 shadow-sm hover:shadow-xl hover:shadow-sky-50 transition-all duration-500 group flex flex-col md:flex-row items-start md:items-center gap-5 relative z-10">
+                                    <div data-branch-icon class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0 group-hover:bg-sky-600 group-hover:text-white transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold text-slate-900 mb-1 text-sm">Khu vực có showroom</h5>
+                                        <p class="text-xs text-slate-500 leading-relaxed text-justify">
+                                            Kỹ thuật viên DigiWater đến tận nhà lấy mẫu theo quy trình chuẩn và chuyển về phòng thí nghiệm.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Card B -->
+                                <div data-branch-card class="p-5 bg-white rounded-2xl border-2 border-sky-100 hover:border-sky-400 shadow-sm hover:shadow-xl hover:shadow-sky-50 transition-all duration-500 group flex flex-col md:flex-row items-start md:items-center gap-5 relative z-10">
+                                    <div data-branch-icon class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0 group-hover:bg-sky-600 group-hover:text-white transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polyline points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold text-slate-900 mb-1 text-sm">Khu vực chưa có showroom</h5>
+                                        <p class="text-xs text-slate-500 leading-relaxed text-justify">
+                                            Khách hàng gửi mẫu qua chuyển phát nhanh. <strong>Chi phí vận chuyển do DigiWater chi trả.</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Connector Line 1 -->
+                        <div class="lg:hidden w-0.5 h-12 bg-sky-200 -my-6"></div>
+                        <!-- Step 3 -->
+                        <div class="flex-1 w-full lg:w-auto flex flex-col items-center lg:items-start reveal delay-200">
+                            <div class="mb-8">
+                                <div data-step-icon class="relative w-24 h-24 rounded-3xl bg-white border-2 border-sky-100 shadow-sm flex items-center justify-center text-sky-600 group hover:border-sky-500 hover:shadow-lg hover:shadow-sky-100 transition-all duration-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 1 1-2-2V6h6v8a2 2 0 1 1-2 2v-2h-2"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>
+                                    <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold flex items-center justify-center">03</div>
+                                </div>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <h4 class="text-xl font-bold text-slate-900 mb-3">Phân tích mẫu nước</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed max-w-xs">
+                                    Phòng thí nghiệm DigiWater tiến hành phân tích các chỉ tiêu cần thiết bằng thiết bị chuyên dụng hiện đại.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Mobile Connector Line 1 -->
+                        <div class="lg:hidden w-0.5 h-12 bg-sky-200 -my-6"></div>
+                        <!-- Step 4 -->
+                        <div class="flex-1 w-full lg:w-auto flex flex-col items-center lg:items-start reveal delay-300">
+                            <div class="mb-8">
+                                <div data-step-icon class="relative w-24 h-24 rounded-3xl bg-white border-2 border-sky-100 shadow-sm flex items-center justify-center text-sky-600 group hover:border-sky-500 hover:shadow-lg hover:shadow-sky-100 transition-all duration-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M8 13h2"/><path d="M8 17h2"/><path d="M14 13h2"/><path d="M14 17h2"/></svg>
+                                    <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-slate-900 text-white text-sm font-bold flex items-center justify-center">04</div>
+                                </div>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <h4 class="text-xl font-bold text-slate-900 mb-3">Trả kết quả & tư vấn</h4>
+                                <p class="text-slate-500 text-sm leading-relaxed max-w-xs">
+                                    Kết quả xét nghiệm được gửi qua ZNS, kèm theo tư vấn giải pháp xử lý nước tối ưu từ chuyên gia.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Highlight Badge -->
+                <div class="mt-6 flex justify-center reveal">
+                    <div class="inline-flex flex-col md:flex-row items-center gap-4 bg-slate-900 text-white px-8 py-4 rounded-2xl shadow-xl shadow-slate-200">
+                        <div class="flex items-center gap-2 text-sky-400 font-bold">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span class="whitespace-nowrap">Kết quả trong 24 giờ</span>
+                        </div>
+                        <div class="hidden md:block w-px h-6 bg-slate-700"></div>
+                        <p class="text-sm text-slate-300">Kết quả xét nghiệm được gửi trong vòng 24 giờ kể từ khi DigiWater tiếp nhận mẫu nước.</p>
+                    </div>
+                </div>
+
+                <!-- Result Illustration Sub-section -->
+                <div class="mt-12 max-w-5xl mx-auto reveal delay-100">
+                    <div class="text-center mb-12">
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">Khách hàng sẽ nhận được báo cáo xét nghiệm chi tiết</h3>
+                            <p class="text-slate-500 max-w-3xl mx-auto">
+                                Kết quả kiểm nghiệm chi tiết từ phòng thí nghiệm DigiWater sẽ được gửi qua 
+                                <span class="text-sky-600 font-bold">Zalo Notification Service (ZNS)</span> 
+                                kèm theo giải pháp đề xuất chính thức.
+                            </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <!-- Zalo Notification Card -->
+                        <div data-result-card class="group reveal delay-200">
+                            <div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-lg group-hover:border-sky-400 group-hover:shadow-2xl group-hover:shadow-sky-100 transition-all duration-500 overflow-hidden">
+                                <div class="relative overflow-hidden rounded-xl mb-6">
+                                    <img data-result-img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/ketqua-zalo.png" alt="Zalo Notification" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer">
+                                </div>
+                                <div class="flex items-center gap-3 text-slate-900 font-bold">
+                                    <div class="w-8 h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                                    </div>
+                                    <span>Thông báo kết quả xét nghiệm qua Zalo</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Lab Report Card -->
+                        <div data-result-card class="group reveal delay-300">
+                            <div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-lg group-hover:border-sky-400 group-hover:shadow-2xl group-hover:shadow-sky-100 transition-all duration-500 overflow-hidden">
+                                <div class="relative overflow-hidden rounded-xl mb-6">
+                                    <img data-result-img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/ketqua-baocao.png" alt="Lab Report" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer">
+                                </div>
+                                <div class="flex items-center gap-3 text-slate-900 font-bold">
+                                    <div class="w-8 h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                                    </div>
+                                    <span>Phiếu kết quả kiểm nghiệm từ DigiWater</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Lab Report Card 1 -->
+                        <div data-result-card class="group reveal delay-300">
+                            <div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-lg group-hover:border-sky-400 group-hover:shadow-2xl group-hover:shadow-sky-100 transition-all duration-500 overflow-hidden">
+                                <div class="relative overflow-hidden rounded-xl mb-6">
+                                    <img data-result-img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/kq-ketqua.png" alt="Lab Report 1" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer">
+                                </div>
+                                <div class="flex items-center gap-3 text-slate-900 font-bold">
+                                    <div class="w-8 h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                                    </div>
+                                    <span>Kết quả kiểm nghiệm</span>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <!-- Lab Report Card 2 -->
+                        <div data-result-card class="group reveal delay-300">
+                            <div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-lg group-hover:border-sky-400 group-hover:shadow-2xl group-hover:shadow-sky-100 transition-all duration-500 overflow-hidden">
+                                <div class="relative overflow-hidden rounded-xl mb-6">
+                                    <img data-result-img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/kq-dexuat.png" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer">
+                                </div>
+                                <div class="flex items-center gap-3 text-slate-900 font-bold">
+                                    <div class="w-8 h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                                    </div>
+                                    <span>Giải pháp đề xuất từ DigiWater</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- Transparency Badge -->
+                    <div class="mt-12 flex justify-center reveal delay-400">
+                        <div class="inline-flex items-center gap-3 bg-sky-50 text-sky-700 px-6 py-3 rounded-full border border-sky-100 font-medium text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-sky-600"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+                            Báo cáo xét nghiệm được cung cấp minh bạch – chi tiết – theo Quy chuẩn kỹ thuật quốc gia
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regional Testing Parameters Section -->
+        <section class="py-10 bg-white border-t border-slate-100">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900">Chỉ tiêu xét nghiệm nước theo khu vực</h2>
+                    <p class="text-slate-500 max-w-3xl mx-auto">DigiWater thực hiện kiểm tra các chỉ tiêu chuyên sâu tùy theo đặc thù nguồn nước và khu vực địa lý để đưa ra giải pháp xử lý tối ưu.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 reveal delay-200">
+                    <!-- Card 1: North -->
+                    <div data-regional-card class="group bg-slate-50 rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-sky-400 transition-all duration-500 hover:-translate-y-2 flex flex-col h-full">
+                        <div class="mb-6 flex items-center justify-between">
+                            <div data-regional-icon class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-sky-600 group-hover:bg-sky-500 group-hover:text-white transition-colors duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12"/><path d="M18 10V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v6"/><path d="M12 13a2 2 0 0 0-2 2c0 1.1.9 2 2 2s2-.9 2-2a2 2 0 0 0-2-2Z"/></svg>
+                            </div>
+                            <span data-regional-label class="text-xs font-bold uppercase tracking-widest text-slate-400 group-hover:text-sky-500 transition-colors">Miền Bắc</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-slate-900">Nước máy đô thị</h3>
+                        <p class="text-sm text-slate-500 mb-8">Khu vực từ Nghệ An trở ra với đặc tính nước có độ cứng cao và khoáng chất lớn.</p>
+                        
+                        <div class="grid grid-cols-2 gap-3 mt-auto">
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt tổng</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt Fe(II)</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo tự do</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h15"/><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"/><path d="M6 14h12"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo Dioxide</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><circle cx="12" cy="12" r="4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ cứng</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 1-1h3l9-9"/><path d="M3 21v-3l9-9"/><path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l-3-3Z"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ màu</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Central & South -->
+                    <div data-regional-card class="group bg-slate-50 rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-sky-400 transition-all duration-500 hover:-translate-y-2 flex flex-col h-full">
+                        <div class="mb-6 flex items-center justify-between">
+                            <div data-regional-icon class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-sky-600 group-hover:bg-sky-500 group-hover:text-white transition-colors duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C5.8 7 6.5 6 8 6c1.5 0 2.2 1 3.5 1s2.2-1 3.5-1 2.2 1 3.5 1 2.9-1 3.5-1"/><path d="M2 12c.6.5 1.2 1 2.5 1 1.3 0 2-1 3.5-1s2.2 1 3.5 1 2.2-1 3.5-1 2.2 1 3.5 1 2.9-1 3.5-1"/><path d="M2 18c.6.5 1.2 1 2.5 1 1.3 0 2-1 3.5-1s2.2 1 3.5 1 2.2-1 3.5-1 2.2 1 3.5 1 2.9-1 3.5-1"/></svg>
+                            </div>
+                            <span data-regional-label class="text-xs font-bold uppercase tracking-widest text-slate-400 group-hover:text-sky-500 transition-colors">Miền Trung &amp; Nam</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-slate-900">Nước máy đô thị</h3>
+                        <p class="text-sm text-slate-500 mb-8">Khu vực từ Hà Tĩnh đến Cà Mau với nguy cơ nhiễm mặn, nhiễm phèn và biến động pH.</p>
+                        
+                        <div class="grid grid-cols-2 gap-3 mt-auto">
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt tổng</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt Fe(II)</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt Fe(III)</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo tự do</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h15"/><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"/><path d="M6 14h12"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo Dioxide</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-3 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 1-1h3l9-9"/><path d="M3 21v-3l9-9"/><path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l-3-3Z"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-xs font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ màu</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Special Sources -->
+                    <div data-regional-card class="group bg-slate-50 rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-sky-400 transition-all duration-500 hover:-translate-y-2 flex flex-col h-full">
+                        <div class="mb-6 flex items-center justify-between">
+                            <div data-regional-icon class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-sky-600 group-hover:bg-sky-500 group-hover:text-white transition-colors duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M7 7a5 5 0 0 1 10 0"/><circle cx="12" cy="15" r="3"/><path d="M12 7v5"/></svg>
+                            </div>
+                            <span data-regional-label class="text-xs font-bold uppercase tracking-widest text-slate-400 group-hover:text-sky-500 transition-colors">Đặc biệt</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-slate-900">Nước giếng & nguồn nước khác</h3>
+                        <p class="text-sm text-slate-500 mb-8">Các nguồn nước ngầm, nước sông hồ có cấu trúc phức tạp, cần kiểm tra đa chỉ tiêu.</p>
+                        
+                        <div class="grid grid-cols-3 gap-2 mt-auto">
+                            <div class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt tổng</span>
+                            </div>
+                            <div class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                                </div>
+                                <span class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo tự do</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><circle cx="12" cy="12" r="4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ cứng</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 1-1h3l9-9"/><path d="M3 21v-3l9-9"/><path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l-3-3Z"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ màu</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C5.8 7 7 6 8 6c1.3 0 2.5 1 3.8 1 1.2 0 2.4-1 3.7-1 1.3 0 2.5 1 3.8 1 1.2 0 2.4-1 3.7-1"/><path d="M2 12c.6.5 1.2 1 2.5 1 1.3 0 2.5-1 3.8-1 1.2 0 2.4 1 3.7 1 1.3 0 2.5-1 3.8-1 1.2 0 2.4 1 3.7 1 1.3 0 2.5-1 3.8-1"/><path d="M2 18c.6.5 1.2 1 2.5 1 1.3 0 2.5-1 3.8-1 1.2 0 2.4 1 3.7 1 1.3 0 2.5-1 3.8-1 1.2 0 2.4 1 3.7 1 1.3 0 2.5-1 3.8-1"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Độ đục</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.4-2.4 2.4-6.2 0-8.5"/><path d="M15.7 15.7c1.1-1.1 1.1-3 0-4.1"/><path d="M8.3 8.3c-1.1 1.1-1.1 3 0 4.1"/><path d="M3.8 3.8c-2.4 2.4-2.4 6.2 0 8.5"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Nitrat</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Amoni</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3"/><path d="m16 2 6 6"/><path d="M12 16H4"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Sắt Fe(II)</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h15"/><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"/><path d="M6 14h12"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Clo Dioxide</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8 8 8"/><path d="m8 16 8-8"/><path d="m13 3 3 3"/><path d="m8 3 3 3"/><path d="m13 18 3 3"/><path d="m8 18 3 3"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">Bicarbonate</span>
+                            </div>
+                            <div data-param-item class="flex items-center group/item p-1.5 rounded-xl hover:bg-white transition-all duration-300">
+                                <div data-param-icon class="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-sky-600 shadow-sm mr-2 group-hover/item:text-cyan-500 group-hover/item:scale-110 transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+                                </div>
+                                <span data-param-label class="text-slate-700 text-[10px] font-medium group-hover/item:text-slate-900 group-hover/item:font-bold transition-all">pH</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Note -->
+                <div class="mt-12 max-w-3xl mx-auto p-6 bg-slate-50 rounded-2xl border-l-4 border-sky-500 shadow-sm reveal delay-300">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-sky-600 shadow-sm mr-4 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 mb-1">Lưu ý</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Danh sách chỉ tiêu có thể thay đổi tùy theo nguồn nước, khu vực địa lý và mục đích kiểm nghiệm. 
+                                Đội ngũ DigiWater sẽ tư vấn các chỉ tiêu cần thiết và phù hợp cho từng trường hợp cụ thể.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipment Section -->
+        <section class="py-10 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-3xl font-bold mb-4">Thiết bị phân tích chuyên dụng</h2>
+                    <p class="text-slate-500 max-w-2xl mx-auto text-center">DigiWater sử dụng các thiết bị phân tích chuyên dụng để đảm bảo kết quả chính xác theo Quy chuẩn kỹ thuật quốc gia.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div data-equipment-card class="p-8 bg-white rounded-3xl shadow-sm border border-transparent hover:border-sky-400 hover:shadow-[0_0_25px_rgba(14,165,233,0.2)] transition-all duration-300 reveal">
+                        <div class="w-12 h-12 bg-sky-50 rounded-xl flex items-center justify-center text-sky-600 mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <h4 class="font-bold mb-2">Máy đo pH & TDS</h4>
+                        <p class="text-sm text-slate-500 text-justify">Đo đạc nhanh và chính xác các chỉ số cơ bản của nguồn nước.</p>
+                    </div>
+                    <div data-equipment-card class="p-8 bg-white rounded-3xl shadow-sm border border-transparent hover:border-sky-400 hover:shadow-[0_0_25px_rgba(14,165,233,0.2)] transition-all duration-300 reveal delay-100">
+                        <div class="w-12 h-12 bg-sky-50 rounded-xl flex items-center justify-center text-sky-600 mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12v.01"/><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM12 21v-4M7 21h10"/></svg>
+                        </div>
+                        <h4 class="font-bold mb-2">Thiết bị quang phổ</h4>
+                        <p class="text-sm text-slate-500 text-justify">Thiết bị quang phổ hiện đại giúp phát hiện các kim loại độc hại ở nồng độ cực thấp.</p>
+                    </div>
+                    <div data-equipment-card class="p-8 bg-white rounded-3xl shadow-sm border border-transparent hover:border-sky-400 hover:shadow-[0_0_25px_rgba(14,165,233,0.2)] transition-all duration-300 reveal delay-200">
+                        <div class="w-12 h-12 bg-sky-50 rounded-xl flex items-center justify-center text-sky-600 mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-4a2 2 0 1 0-4 0v4"/><path d="M14 3.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/><path d="M20 8.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/><path d="M8 8.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/><path d="M18 15.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/><path d="M10 15.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>
+                        </div>
+                        <h4 class="font-bold mb-2">Máy đo vi sinh</h4>
+                        <p class="text-sm text-slate-500 text-justify">Nuôi cấy và định danh các loại vi khuẩn gây hại có trong mẫu nước.</p>
+                    </div>
+                    <div data-equipment-card class="p-8 bg-white rounded-3xl shadow-sm border border-transparent hover:border-sky-400 hover:shadow-[0_0_25px_rgba(14,165,233,0.2)] transition-all duration-300 reveal delay-300">
+                        <div class="w-12 h-12 bg-sky-50 rounded-xl flex items-center justify-center text-sky-600 mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v8L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45L14 10V2z"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg>
+                        </div>
+                        <h4 class="font-bold mb-2">Hóa chất chuyên dụng</h4>
+                        <p class="text-sm text-slate-500 text-justify">Sử dụng hóa chất tinh khiết chuyên dụng giúp phát hiện chính xác các tạp chất hóa học.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Services -->
+        <section class="relative py-12 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
+            <!-- background glow -->
+            <div class="absolute inset-0 pointer-events-none">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-sky-400/20 blur-3xl"></div>
+            </div>
+
+            <div class="container mx-auto px-4 relative">
+
+                <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl border border-slate-200 p-12 text-center">
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">
+                        Bạn cần kiểm tra nguồn nước trước khi chọn giải pháp lọc?
+                    </h2>
+
+                    <p class="text-lg text-slate-500 mb-10 max-w-2xl mx-auto">
+                        Hãy liên hệ DigiWater để được xét nghiệm nguồn nước miễn phí và nhận tư vấn chi tiết từ đội ngũ chuyên gia phân tích nước.
+                    </p>
+
+                    <a href="contact.html"
+                    class="inline-flex items-center gap-3 bg-sky-600 hover:bg-sky-700 text-white font-bold text-lg px-10 py-4 rounded-xl shadow-lg shadow-sky-200 transition-all duration-300">
+
+                        Liên hệ tư vấn xét nghiệm
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <path d="M5 12h14"/>
+                            <path d="M12 5l7 7-7 7"/>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+        <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 lg:col-span-1">
+                    <img src="https://cdn.thegioidiengiai.com/thegioidiengiaicdn/logo-digiwater/digiwater-logo-01.png" alt="DigiWater Logo" class="h-10 mb-6 brightness-0 invert" referrerPolicy="no-referrer">
+                    <p class="text-sm leading-relaxed text-justify">
+                        DigiWater – Viện nghiên cứu, kiểm định và phân tích nguồn nước chuyên sâu tại Việt Nam. Thuộc hệ sinh thái Thế Giới Điện Giải & Thế Giới Lọc Tổng.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Liên kết</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="index.html" class="hover:text-sky-400 transition-colors">Trang chủ</a></li>
+                        <li><a href="about.html" class="hover:text-sky-400 transition-colors">Về DigiWater</a></li>
+                        <li><a href="services.html" class="hover:text-sky-400 transition-colors">Dịch vụ xét nghiệm</a></li>
+                        <li><a href="contact.html" class="hover:text-sky-400 transition-colors">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Dịch vụ</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="services.html" class="hover:text-sky-400 transition-colors">Xét nghiệm nước máy</a></li>
+                        <li><a href="services.html" class="hover:text-sky-400 transition-colors">Phân tích nước giếng</a></li>
+                        <li><a href="services.html" class="hover:text-sky-400 transition-colors">Kiểm định nước uống</a></li>
+                        <li><a href="services.html" class="hover:text-sky-400 transition-colors">Tư vấn giải pháp lọc</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Liên hệ</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-sky-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>509 Lê Quang Định, Phường Hạnh Thông, TP. Hồ Chí Minh</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-sky-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span>contact@digiwater.vn</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-sky-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span class="text-white font-bold">1800 8130</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 text-center text-xs">
+                <p>&copy; 2026 DigiWater. All rights reserved. Powered by Thế Giới Điện Giải.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
